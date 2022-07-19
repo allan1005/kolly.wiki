@@ -208,22 +208,23 @@ flush privileges; # 所有通过 user表的修改，必须用该命令才能生�
 ```
 
 # 10 相关目录介绍
-文件                 位置 <br/>
-客户端程序及脚本      /usr/bin <br/>
-mysqld服务           /usr/sbin <br/>
-配置文件             /etc/my.cnf <br/>
-数据目录             /var/lib/mysql <br/>
-错误日志             /var/log/mysqld.log <br/>
-私有安全文件         /var/lib/mysql-files <br/>
-系统初始化脚本       /etc/init.d/mysqld <br/>
-系统服务            /mysqld <br/>
-Pid文件             /var/run/mysql/mysqld.pid <br/>
-Socket             /var/lib/mysql.mysqld.pid <br/>
-字典目录            /var/lib/mysql-keyring <br/>
-操作手册            /usr/share/man <br/>
-头文件              /usr/include/mysql <br/>
-LIB库              /usr/lib/mysql <br/>
-共享文件           /usr/share/mysql <br/>
+文件|位置
+--|:--:
+客户端程序及脚本|/usr/bin <br/>
+mysqld服务|/usr/sbin <br/>
+配置文件|/etc/my.cnf <br/>
+数据目录|/var/lib/mysql <br/>
+错误日志 |/var/log/mysqld.log <br/>
+私有安全文件|/var/lib/mysql-files <br/>
+系统初始化脚本|/etc/init.d/mysqld <br/>
+系统服务|/mysqld <br/>
+Pid文件|/var/run/mysql/mysqld.pid <br/>
+Socket |/var/lib/mysql.mysqld.pid <br/>
+字典目录|/var/lib/mysql-keyring <br/>
+操作手册|/usr/share/man <br/>
+头文件|/usr/include/mysql <br/>
+LIB库|/usr/lib/mysql <br/>
+共享文件|/usr/share/mysql <br/>
 
 
 
