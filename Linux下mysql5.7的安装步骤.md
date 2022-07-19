@@ -71,7 +71,7 @@ rpm -ivh mysql-community-server-5.7.16-1.el7.x86_64.rpm
 　　　2. 如果前面第 1.3 步没检查好，在安装 mysql-community-server 会报错。<br/>
 
 # 4 查看MySQL 的安装版本
-执行 " mysqladmin –version " 命令，类似 " java -version " 如果输出版本消息，即为安装成功。
+执行 " mysqladmin -–version " 命令，类似 " java -version " 如果输出版本消息，即为安装成功。
 ![image](https://user-images.githubusercontent.com/94037891/179712209-a92119f9-1a10-4125-855a-6581106289f4.png)
 
 
